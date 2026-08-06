@@ -1,0 +1,45 @@
+# venvs
+.venv/
+venv/
+env/
+
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# Cursor IDE
+.cursor/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Personal / local notes (not product docs)
+pers_notes*.txt
+notes.docx
+*.docx
+
+# Big artifacts we don't want in git
+mlruns/
+artifacts/
+data/raw/
+data/processed/
+*.log
+*.db
+
+# BUT keep our bundled serving model in the repo
+!src/serving/model/
+!src/serving/model/**
+
+# Keep the Docker production export path
+!src/serving/model/production/
+!src/serving/model/production/**
