@@ -1,7 +1,7 @@
 # Telco Customer Churn Prediction Platform
 
 **Product:** ChurnGuard  
-**Folder:** `13.telco-customer-churn-prediction-platform(anasRiad)`  
+**Folder:** `telco-customer-churn-prediction-platform`  
 **Short name / package:** `churnguard-ml`  
 **API:** ChurnGuard API  
 **MLflow experiment:** `churnguard-prod`  
