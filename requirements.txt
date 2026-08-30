@@ -15,7 +15,7 @@ great-expectations==1.5.8
 gradio==5.20.1
 opentelemetry-api==1.27.0
 opentelemetry-sdk==1.27.0
-opentelemetry-exporter-otlp==1.27.0
+opentelemetry-exporter-otlp==1.44.0
 opentelemetry-instrumentation-fastapi==0.48b0
 pytest==8.3.5
 httpx==0.28.1
